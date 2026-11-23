@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#2d0f4a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
-    <meta name="description" content="Biome Bites web demo — ilk 3 bölümü tarayıcında oyna.">
+    <meta name="description" content="Biome Bites web demo — tarayıcında hemen oyna.">
     <title>Biome Bites — Web Demo</title>
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
@@ -82,13 +82,13 @@
         var buildUrl = "Build";
         var config = {
           arguments: [],
-          dataUrl: buildUrl + "/e735fb665ceaefdcf72f7fe8931c8635.data.unityweb",
-          frameworkUrl: buildUrl + "/ad61c47c2369d83082beef7784b56b93.framework.js.unityweb",
-          codeUrl: buildUrl + "/738d8fb47419c63134d3fc0ad8f2e8e8.wasm.unityweb",
+          dataUrl: buildUrl + "/71207fa6bad40b8c2542fc13a1971442.data.unityweb",
+          frameworkUrl: buildUrl + "/d3365a375fb98f10e8b5a0d295cafbef.framework.js.unityweb",
+          codeUrl: buildUrl + "/2a241dcf09fdcb05d07e61b7f95f8d77.wasm.unityweb",
           streamingAssetsUrl: "StreamingAssets",
-          companyName: "ShiroKinStudio",
-          productName: "Biome Bites Match 3",
-          productVersion: "2.4",
+          companyName: "Shirokinstudio",
+          productName: "BiomeBites",
+          productVersion: "1.2.6",
           // Demo progress lives in Application.persistentDataPath (IndexedDB); persist every write.
           autoSyncPersistentDataPath: true,
           // Cap the render resolution on 3x phones: big memory/fill-rate win, no visible loss for 2D.
@@ -100,7 +100,7 @@
         };
 
         var script = document.createElement("script");
-        script.src = buildUrl + "/212aed5b9e44af5133534dbeb3e6e25a.loader.js";
+        script.src = buildUrl + "/c491e7f3ab447016269c3e9934082bcd.loader.js";
         script.onerror = function () { showError("Oyun dosyaları indirilemedi. Bağlantını kontrol edip tekrar dene."); };
         script.onload = function () {
           createUnityInstance(canvas, config, function (progress) {
